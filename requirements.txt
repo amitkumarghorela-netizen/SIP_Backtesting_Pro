@@ -1,0 +1,9 @@
+pandas
+numpy
+yfinance
+pyxirr
+openpyxl
+matplotlib
+requests
+tqdm
+scipy

@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# VS Code settings
+.vscode/
+
+# IDE
+.idea/
+
+# Generated reports
+Reports/
+
+# Downloaded market data
+Data/
+
+# Logs
+Logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Zip artifacts
+*.zip
